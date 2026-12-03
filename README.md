@@ -31,7 +31,7 @@ COBERTURA.md                 gráficos cobertos, por operadora
 
 ## Requisitos
 - App desktop do Claude, com o navegador embutido e o conector do Slack.
-- VPN da Bemobi e login no Grafana.
+- VPN da   e login no Grafana.
 
 ## Uso
 - **Rodar:** peça ao Claude "roda a rotina do NOC".
@@ -43,5 +43,5 @@ COBERTURA.md                 gráficos cobertos, por operadora
 - **0.1.0:** primeira versão: 174 gráficos, alertas por DM.
 
 Para atualizar o plugin instalado:
-- **Claude Code:** `/plugin marketplace update noc-bemobi`, depois `/plugin update noc-desvios`.
+- **Claude Code:** `/plugin marketplace update noc- `, depois `/plugin update noc-desvios`.
 - **App desktop:** Settings → Plugins → "…" no Noc desvios.
