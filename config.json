@@ -1,17 +1,38 @@
 {
   "grafana": "https://grafanasp.bemobi.com.br",
-  "tolerancia": 0.20,
+  "navegador": "embutido",
+  "tolerancia": 0.25,
   "pisoVolume": 100,
   "semDadosMin": 40,
   "rebuscarDiaRecente": false,
+  "paralelo": 3,
+  "ignorarPastas": [
+    "Monitoramento NOC"
+  ],
   "alerta": {
     "destino": "dm-proprio",
-    "mencao": ""
+    "mencao": "auto"
   },
   "operadoras": {
-    "Claro":   { "fuso": -3, "pasta": "paineis/Claro" },
-    "ClaroCA": { "fuso": -6, "pasta": "paineis/ClaroCA" },
-    "Tim":     { "fuso": -3, "pasta": "paineis/Tim" },
-    "Vivo":    { "fuso": -3, "pasta": "paineis/Vivo" }
+    "Claro": {
+      "fuso": -3,
+      "pasta": "paineis/Claro",
+      "emoji": ":claro:"
+    },
+    "ClaroCA": {
+      "fuso": -6,
+      "pasta": "paineis/ClaroCA",
+      "emoji": ":claro:"
+    },
+    "Tim": {
+      "fuso": -3,
+      "pasta": "paineis/Tim",
+      "emoji": ":tim:"
+    },
+    "Vivo": {
+      "fuso": -3,
+      "pasta": "paineis/Vivo",
+      "emoji": ":vivo:"
+    }
   }
 }

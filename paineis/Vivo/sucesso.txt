@@ -23,29 +23,3 @@ https://grafanasp.bemobi.com.br/d/73a935QZk/vms-vivo-avisa?orgId=1&refresh=5m&fr
 https://grafanasp.bemobi.com.br/d/ce6x6fxWz/zero-balance-accesses?orgId=1&refresh=5m&from=now-7d&to=now&fullscreen&panelId=2
 https://grafanasp.bemobi.com.br/d/ce6x6fxWz/zero-balance-accesses?orgId=1&refresh=5m&from=now-7d&to=now&fullscreen&panelId=3
 https://grafanasp.bemobi.com.br/d/ce6x6fxWz/zero-balance-accesses?orgId=1&refresh=5m&from=now-7d&to=now&fullscreen&panelId=4
-
-####### Adicionados em 30/10/2026 (dashboards de conferência do NOC) #######
-
-# Aprovisionamento - Overview
-https://grafanasp.bemobi.com.br/d/5vux6ETvz/vivo-services-overview?orgId=1&fullscreen&panelId=24
-
-# Aprovisionamento - VMS (Create/Modify/Delete OK)
-https://grafanasp.bemobi.com.br/d/5vux6ETvz/vivo-services-overview?orgId=1&fullscreen&panelId=25
-
-# Check Balance - Total Request and Channel Request
-https://grafanasp.bemobi.com.br/d/5vux6ETvz/vivo-services-overview?orgId=1&fullscreen&panelId=32
-
-# Recorded Messages
-https://grafanasp.bemobi.com.br/d/5vux6ETvz/vivo-services-overview?orgId=1&fullscreen&panelId=40
-
-# Retrieval Calls
-https://grafanasp.bemobi.com.br/d/5vux6ETvz/vivo-services-overview?orgId=1&fullscreen&panelId=20
-
-# Vivo Avisa - Missed Call SMS
-https://grafanasp.bemobi.com.br/d/5vux6ETvz/vivo-services-overview?orgId=1&fullscreen&panelId=14
-
-# Microloan - Elegíveis
-https://grafanasp.bemobi.com.br/d/5vux6ETvz/vivo-services-overview?orgId=1&fullscreen&panelId=28
-
-# Cliques no link Pix
-https://grafanasp.bemobi.com.br/d/5vux6ETvz/vivo-services-overview?orgId=1&fullscreen&panelId=27
